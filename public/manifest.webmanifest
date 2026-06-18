@@ -1,0 +1,9 @@
+{
+  "name": "Study Ledger",
+  "short_name": "Study",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f3",
+  "theme_color": "#217a6b",
+  "description": "本地优先的学习计划、每日打卡和进度统计工具。"
+}
